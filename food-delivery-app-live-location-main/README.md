@@ -47,7 +47,7 @@ A comprehensive food delivery application with real-time location tracking for d
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Jagadeeshreddy14/food-delivery-app-live-location.git
+   git clone https://github.com/mahesh18465/food-ordering-system-live-tracting.git
    cd food-delivery-app-live-location
    ```
 
